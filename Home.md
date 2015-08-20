@@ -8,5 +8,5 @@ https://twiki.eurecom.fr/twiki/bin/view/OpenAirInterface/HowToConnectOAIENBWithO
 
 To-Do:
 -----
-1. Resource allocation type 1 not supported.
+1. PHY: Resource allocation type 1 not supported.
 
